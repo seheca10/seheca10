@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sebastian-henao-cardona.netlify.app"><img src="https://img.shields.io/badge/Portafolio-b8ff35?style=for-the-badge&logo=astro&logoColor=black" alt="Portafolio"/></a>
+  <a href="https://sebastian-henao-cardona.netlify.app"><img src="https://img.shields.io/badge/Portafolio-4f7cff?style=for-the-badge&logo=astro&logoColor=white" alt="Portafolio"/></a>
   <a href="https://www.linkedin.com/in/sebastian-henao-cardona-90825217a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://wa.me/573024264291"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
   <a href="mailto:sebastian.henao1014@outlook.com"><img src="https://img.shields.io/badge/Correo-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Correo"/></a>
