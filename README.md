@@ -26,7 +26,6 @@
 
 | Proyecto | Qué resuelve | Stack |
 |---|---|---|
-| [**Inventarios de propiedades**](https://github.com/seheca10/inventario-de-propiedades) | Digitaliza la entrega y recepción de inmuebles en arriendo: PDF automático, firma electrónica, PQRS con cotizaciones y trazabilidad. **En producción, con más de 200 pruebas automatizadas.** | Laravel 12 · Livewire · MySQL |
 | [**Odoo Shop Backend**](https://github.com/seheca10/odoo-shop-backend) | API que conecta una tienda React con Odoo ERP: productos, clientes, cotizaciones y facturas por XML-RPC. | Laravel · Odoo · XML-RPC |
 | [**F2Fit Wellness Tracker**](https://github.com/seheca10/f2fit-wellness-tracker) | Registro de bienestar diario en menos de 30 segundos (prueba técnica documentada). | Laravel 12 API · React 19 · Vite |
 | [**Portafolio**](https://github.com/seheca10/portfolio-frontend) | Sitio personal y blog con contenido administrable. | Astro · Sanity · Tailwind |
@@ -34,6 +33,7 @@
 
 **Proyectos privados para clientes** (los describo en el [portafolio](https://sebastian-henao-cardona.netlify.app)):
 
+- **Sistema de inventarios de propiedades en arriendo** (en producción): entrega y recepción de inmuebles desde el celular, PDF automático, firma electrónica y PQRS con trazabilidad. Laravel 12 + Livewire, con más de 200 pruebas automatizadas
 - SaaS de citas para barberías y salones de belleza
 - Plataforma de venta de tickets en Chile
 - App móvil de e-commerce para una importadora colombiana en Santiago
